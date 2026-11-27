@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N Abhilash — AI/ML &amp; Data Science Engineer</title>
+  <meta name="description" content="N Abhilash — MCA @ PES University. Building evaluated, production-ready GenAI, NLP, Machine Learning, and real-time analytics systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Atmospheric Layer -->
+  <canvas id="neuralCanvas" aria-hidden="true"></canvas>
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <div class="ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ambient-orb orb-2" aria-hidden="true"></div>
+
+  <!-- Floating Glass Navbar -->
+  <header class="nav-wrap">
+    <nav class="nav-pill" aria-label="Primary Navigation">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span class="brand-name">N Abhilash</span>
+      </a>
+      <div class="nav-links">
+        <a href="#work" class="nav-link" data-spy="work">Work</a>
+        <a href="#bugsense-lab" class="nav-link" data-spy="bugsense-lab">BugSense Lab</a>
+        <a href="#stack" class="nav-link" data-spy="stack">Stack</a>
+        <a href="#education" class="nav-link" data-spy="education">Education</a>
+        <a href="#contact" class="nav-link" data-spy="contact">Contact</a>
+      </div>
+      <div class="nav-right">
+        <button class="cmd-trigger" id="cmdTrigger" title="Open Command Palette (Ctrl+K)">
+          <span>⌘K</span>
+        </button>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle Light/Dark Theme" title="Toggle theme">
+          <span id="themeIcon">☀</span>
+        </button>
+        <a href="https://github.com/Abhilash0328" target="_blank" rel="noopener" class="icon-btn" aria-label="GitHub" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="resume.html" class="pill-cta">Resume ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="hero-left reveal">
+          <div class="eyebrow-pill">
+            <span class="live-indicator"></span>
+            <span>Bangalore, India · Open to AI/ML &amp; Data Science Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Engineering <span class="serif-accent">evaluated,</span><br />
+            production-ready<br />
+            <span class="serif-accent">AI &amp; ML</span> systems.
+          </h1>
+
+          <p class="hero-desc">
+            I'm <strong>N Abhilash</strong>, an MCA candidate at <strong>PES University</strong> designing multimodal GenAI applications, leakage-free NLP &amp; retrieval pipelines, and real-time streaming analytics—from statistical benchmarks to containerized Google Cloud Run deployments.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn-primary">
+              <span>Explore Flagship Work</span>
+              <span class="btn-arrow">↓</span>
+            </a>
+            <a href="https://nivesh-rakshak-3apdflhynq-as.a.run.app" target="_blank" rel="noopener" class="btn-outline">
+              <span class="dot-green"></span>
+              <span>Launch Live App</span>
+            </a>
+            <a href="resume.html" class="btn-ghost">ATS Resume →</a>
+          </div>
+
+          <div class="hero-kpis">
+            <div class="kpi">
+              <span class="kpi-val" data-count="100" data-suffix="%">100%</span>
+              <span class="kpi-lbl">F1 on 60-Chat GenAI Eval</span>
+            </div>
+            <div class="kpi">
+              <span class="kpi-val" data-count="0.034" data-decimals="3" data-suffix="s">0.034s</span>
+              <span class="kpi-lbl">Live Cloud Run p95 Latency</span>
+            </div>
+            <div class="kpi">
+              <span class="kpi-val" data-count="0.803" data-decimals="3">0.803</span>
+              <span class="kpi-lbl">BugSense Root-Cause F1</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Playable Interactive AI Sandbox -->
+        <div class="hero-right reveal">
+          <div class="console-shell spotlight-card">
+            <div class="console-topbar">
+              <div class="console-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="console-tabs" role="tablist" aria-label="Interactive AI Sandbox">
+                <button class="c-tab active" data-sandbox="nivesh" role="tab" aria-selected="true">Nivesh Sandbox</button>
+                <button class="c-tab" data-sandbox="bugsense" role="tab" aria-selected="false">BugSense Triage</button>
+              </div>
+              <span class="console-status">● INTERACTIVE</span>
+            </div>
+            <div class="console-body" id="sandboxBody">
+              <!-- Populated & interactive via script.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recruiter Proof Strip (Scannable 5-Second Credibility Anchor) -->
+    <section class="proof-strip-wrap container reveal" aria-label="Verified Engineering Highlights">
+      <div class="proof-strip">
+        <div class="proof-item">
+          <span class="proof-dot dot-emerald"></span>
+          <div>
+            <strong>Production Cloud Run</strong>
+            <span>2 containers · Firestore · CI/CD</span>
+          </div>
+        </div>
+        <div class="proof-item">
+          <span class="proof-dot dot-amber"></span>
+          <div>
+            <strong>64 Automated Tests</strong>
+            <span>Pytest + TypeScript · 0 lint errors</span>
+          </div>
+        </div>
+        <div class="proof-item">
+          <span class="proof-dot dot-violet"></span>
+          <div>
+            <strong>50-Fold Leakage-Free CV</strong>
+            <span>+ unseen-project holdout tests</span>
+          </div>
+        </div>
+        <div class="proof-item">
+          <span class="proof-dot dot-emerald"></span>
+          <div>
+            <strong>Real-Time Streaming</strong>
+            <span>Kafka → Spark + Gemini API</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Featured Work -->
+    <section id="work" class="section container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-tag">01 / SELECTED SYSTEMS</span>
+          <h2>Shipped <span class="serif-accent">work</span> &amp; engineering depth.</h2>
+        </div>
+        <div class="filter-pills" role="group" aria-label="Filter projects">
+          <button class="f-pill active" data-filter="all">All</button>
+          <button class="f-pill" data-filter="genai">GenAI &amp; Cloud</button>
+          <button class="f-pill" data-filter="ml">ML &amp; NLP</button>
+          <button class="f-pill" data-filter="streaming">Streaming</button>
+          <button class="f-pill" data-filter="fullstack">Full-Stack</button>
+        </div>
+      </div>
+
+      <!-- Featured #1 Spotlight Bento: Nivesh Rakshak -->
+      <article class="flagship-bento spotlight-card reveal" data-categories="genai ml fullstack">
+        <div class="flagship-left">
+          <div class="flagship-badges">
+            <span class="chip chip-emerald">● Live on Google Cloud Run</span>
+            <span class="chip chip-muted">Gemini 4 Sprint · Finance Track</span>
+          </div>
+          <h3>Nivesh Rakshak — Privacy-First Investment-Scam Checker</h3>
+          <p class="flagship-desc">
+            A mobile-first PWA and FastAPI verification engine protecting Indian retail investors from WhatsApp/Telegram fraud. Masks phone numbers locally in-browser before upload, runs Gemini 4 structured Vision OCR + Search Grounding, and enforces <strong>12 deterministic SEBI/NSE/NPCI/typosquatting rules</strong> with official citations in English, Hindi, and Kannada.
+          </p>
+
+          <div class="flagship-metrics">
+            <div class="fm-item">
+              <strong>100.0% F1</strong>
+              <span>60-Chat EN/HI/KN Eval</span>
+            </div>
+            <div class="fm-item">
+              <strong>0.034s p95</strong>
+              <span>Live Cloud Run Latency</span>
+            </div>
+            <div class="fm-item">
+              <strong>64 CI Tests</strong>
+              <span>Zero-PII Verified Suite</span>
+            </div>
+          </div>
+
+          <div class="tech-pills">
+            <span>Gemini 4 API</span>
+            <span>FastAPI</span>
+            <span>Pydantic v2</span>
+            <span>React 19 + TS</span>
+            <span>Google Cloud Run</span>
+            <span>Firestore</span>
+            <span>Docker</span>
+            <span>GitHub Actions</span>
+          </div>
+
+          <div class="flagship-actions">
+            <a href="https://nivesh-rakshak-3apdflhynq-as.a.run.app" target="_blank" rel="noopener" class="btn-primary btn-sm">Open Live App ↗</a>
+            <a href="https://youtu.be/VuGGJoiwT2Y" target="_blank" rel="noopener" class="btn-outline btn-sm">Watch Demo Video ↗</a>
+            <a href="https://github.com/Abhilash0328/nivesh-rakshak" target="_blank" rel="noopener" class="btn-outline btn-sm">GitHub Repo ↗</a>
+            <button class="btn-ghost btn-sm" data-open-modal="nivesh-rakshak">Full Architecture →</button>
+          </div>
+        </div>
+
+        <!-- Interactive Architecture Pipeline Inspector -->
+        <div class="flagship-right">
+          <div class="arch-card">
+            <div class="arch-head">
+              <span class="mono-xs">CLICK ANY STAGE TO INSPECT</span>
+              <span class="mono-xs accent-amber">2× CLOUD RUN</span>
+            </div>
+            <div class="arch-flow" id="archFlow">
+              <button class="arch-node active" data-stage="0">
+                <div class="node-idx">01</div>
+                <div class="node-text">
+                  <strong>Client-Side PII Masking</strong>
+                  <span>[PHONE:+44-XXXX] locally before upload</span>
+                </div>
+              </button>
+              <div class="arch-connector"></div>
+              <button class="arch-node" data-stage="1">
+                <div class="node-idx">02</div>
+                <div class="node-text">
+                  <strong>Gemini 4 Multimodal Extraction</strong>
+                  <span>Structured Pydantic JSON · Vision OCR · .zip</span>
+                </div>
+              </button>
+              <div class="arch-connector"></div>
+              <button class="arch-node" data-stage="2">
+                <div class="node-idx">03</div>
+                <div class="node-text">
+                  <strong>Deterministic Verification + Grounding</strong>
+                  <span>SEBI · NSE/BSE ASM/GSM · NPCI · Google Search</span>
+                </div>
+              </button>
+              <div class="arch-connector"></div>
+              <button class="arch-node arch-node-final" data-stage="3">
+                <div class="node-idx">04</div>
+                <div class="node-text">
+                  <strong>Cited Verdict &amp; Elder Mode Output</strong>
+                  <span>EN / HI / KN · Voice · Evidence PNG · 1930 Draft</span>
+                </div>
+              </button>
+            </div>
+            <div class="arch-detail" id="archDetail"></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Bento Grid for Projects 2–5 -->
+      <div class="bento-grid" id="projectGrid"></div>
+    </section>
+
+    <!-- Interactive BugSense Evaluation Workbench -->
+    <section id="bugsense-lab" class="section container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-tag">02 / RESEARCH &amp; EVALUATION WORKBENCH</span>
+          <h2>BugSense — <span class="serif-accent">rigorous</span> ML validation.</h2>
+          <p class="section-sub">
+            My MCA Capstone at PES University (guided by Dr. Rajani S): an offline NLP &amp; hybrid retrieval engine over <strong>367 real open-source Java bug reports</strong>, evaluated with leakage-free 5-fold × 10 repeated CV and whole-project holdout splits.
+          </p>
+        </div>
+      </div>
+
+      <div class="workbench spotlight-card reveal">
+        <div class="wb-sidebar">
+          <span class="mono-xs" style="color:var(--text-3); margin-bottom:10px; display:block;">INTERACTIVE MODULES</span>
+          <button class="wb-tab active" data-bench="root-cause">
+            <strong>01 · Root Cause (Model 2)</strong>
+            <span>3-Class Naive Bayes · 0.803 F1</span>
+          </button>
+          <button class="wb-tab" data-bench="failure-cat">
+            <strong>02 · Failure Type (Model 1)</strong>
+            <span>12-Class LogReg · 0.443 F1</span>
+          </button>
+          <button class="wb-tab" data-bench="retrieval">
+            <strong>03 · Hybrid Retrieval</strong>
+            <span>Soft Weighting · +14.1% Hit@5</span>
+          </button>
+          <button class="wb-tab" data-bench="tuner">
+            <strong>04 · Weight Tuner Playground</strong>
+            <span>Drag sliders · Live re-ranking</span>
+          </button>
+
+          <div class="wb-note">
+            <span class="mono-xs accent-emerald">LEAKAGE-FREE GUARANTEE</span>
+            <p>TF-IDF vocabulary is fitted strictly on training folds inside every split; secondary benchmark holds out entire unseen Java projects.</p>
+          </div>
+        </div>
+
+        <div class="wb-main" id="benchmarkView"></div>
+      </div>
+    </section>
+
+    <!-- Technical Stack Architecture -->
+    <section id="stack" class="section container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-tag">03 / TECHNICAL ARCHITECTURE</span>
+          <h2>Stack built to <span class="serif-accent">validate &amp; ship.</span></h2>
+        </div>
+      </div>
+
+      <div class="stack-grid reveal">
+        <div class="stack-card spotlight-card tilt-card">
+          <div class="stack-num">01</div>
+          <h3>GenAI &amp; LLM Systems</h3>
+          <p>Production multimodal extraction, deterministic guardrails, search grounding, and automated benchmark suites.</p>
+          <div class="tech-pills">
+            <span>Google Gemini 4 API</span>
+            <span>Pydantic Structured Output</span>
+            <span>Vision OCR</span>
+            <span>Search Grounding</span>
+            <span>Prompt-Injection Defense</span>
+            <span>Zero-PII Pipelines</span>
+          </div>
+        </div>
+
+        <div class="stack-card spotlight-card tilt-card">
+          <div class="stack-num">02</div>
+          <h3>Machine Learning &amp; NLP</h3>
+          <p>Leakage-free cross-validation, domain feature engineering, statistical ablation, and hybrid IR retrieval.</p>
+          <div class="tech-pills">
+            <span>Scikit-learn</span>
+            <span>TF-IDF &amp; N-grams</span>
+            <span>Logistic Regression</span>
+            <span>Naive Bayes &amp; SVM</span>
+            <span>Random Forest</span>
+            <span>K-Means Clustering</span>
+            <span>OpenCV</span>
+          </div>
+        </div>
+
+        <div class="stack-card spotlight-card tilt-card">
+          <div class="stack-num">03</div>
+          <h3>Backend, Data &amp; Streaming</h3>
+          <p>Low-latency APIs, real-time event pipelines, relational &amp; NoSQL storage, and interactive dashboards.</p>
+          <div class="tech-pills">
+            <span>Python 3.11</span>
+            <span>FastAPI</span>
+            <span>Apache Kafka</span>
+            <span>Apache Spark</span>
+            <span>Apache Flink</span>
+            <span>Pandas &amp; NumPy</span>
+            <span>SQL · SQLite · Firestore</span>
+            <span>Streamlit &amp; Plotly</span>
+          </div>
+        </div>
+
+        <div class="stack-card spotlight-card tilt-card">
+          <div class="stack-num">04</div>
+          <h3>Cloud, CI/CD &amp; Frontend</h3>
+          <p>Containerized microservices, secret management, automated test suites, and responsive TypeScript UIs.</p>
+          <div class="tech-pills">
+            <span>Google Cloud Run</span>
+            <span>Cloud Build &amp; Secret Mgr</span>
+            <span>Docker</span>
+            <span>GitHub Actions CI</span>
+            <span>pytest &amp; ruff</span>
+            <span>React 19 &amp; TypeScript</span>
+            <span>Node.js &amp; Tailwind</span>
+            <span>AWS (Fundamentals)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Timeline -->
+    <section id="education" class="section container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-tag">04 / ACADEMIC FOUNDATION</span>
+          <h2>Education</h2>
+        </div>
+      </div>
+
+      <div class="timeline reveal">
+        <div class="tl-item spotlight-card tilt-card">
+          <div class="tl-meta">
+            <span class="chip chip-amber">2025 – 2027 (Expected)</span>
+            <span class="mono-xs">Bangalore, India</span>
+          </div>
+          <h3>Master of Computer Applications (MCA)</h3>
+          <div class="tl-org">PES University, Bangalore</div>
+          <p>Specializing in Machine Learning, Natural Language Processing, Big Data Analytics, and Cloud Software Engineering. Currently developing the <strong>BugSense</strong> capstone under Dr. Rajani S.</p>
+        </div>
+
+        <div class="tl-item spotlight-card tilt-card">
+          <div class="tl-meta">
+            <span class="chip chip-emerald">CGPA: 8.03 / 10</span>
+            <span class="mono-xs">Hubli, India</span>
+          </div>
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <div class="tl-org">KLE Society PC Jabin Science College, Hubli</div>
+          <p>Core undergraduate training in Data Structures &amp; Algorithms, Relational Databases, Python, C, and Full-Stack Web Engineering.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="section container">
+      <div class="contact-panel spotlight-card reveal">
+        <div class="contact-left">
+          <span class="section-tag">05 / GET IN TOUCH</span>
+          <h2>Let's build <span class="serif-accent">impactful</span> AI together.</h2>
+          <p>Actively looking for Data Science, Machine Learning, NLP, and GenAI Engineering internships or junior roles in Bangalore or remote.</p>
+        </div>
+        <div class="contact-right">
+          <button class="btn-primary contact-btn" id="copyEmailBtn" data-email="nabhilash0328@gmail.com">
+            <span>Copy Email · nabhilash0328@gmail.com</span>
+          </button>
+          <div class="contact-links">
+            <a href="resume.html" class="btn-outline btn-sm">Download ATS Resume ↗</a>
+            <a href="https://github.com/Abhilash0328" target="_blank" rel="noopener" class="btn-outline btn-sm">GitHub (@Abhilash0328) ↗</a>
+            <a href="tel:+918660727569" class="btn-ghost btn-sm">+91 86607 27569</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© 2026 N Abhilash · Press <kbd>Ctrl</kbd>+<kbd>K</kbd> anywhere for quick navigation</span>
+    <span class="mono-xs">github.com/Abhilash0328</span>
+  </footer>
+
+  <!-- Slide-Over Case Study Drawer -->
+  <div class="drawer-backdrop" id="projectModal" aria-hidden="true">
+    <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="drawer-head">
+        <span class="mono-xs">SYSTEM_CASE_STUDY</span>
+        <button class="drawer-close" id="closeModalBtn" aria-label="Close case study">ESC ✕</button>
+      </div>
+      <div class="drawer-body" id="modalBody"></div>
+    </aside>
+  </div>
+
+  <!-- Command Palette (Ctrl + K) -->
+  <div class="cmd-backdrop" id="cmdModal" aria-hidden="true">
+    <div class="cmd-dialog" role="dialog" aria-modal="true" aria-label="Command Palette">
+      <div class="cmd-input-row">
+        <span class="mono-xs">⌘</span>
+        <input type="text" id="cmdInput" placeholder="Jump to project, run sandbox, copy email, toggle theme..." autocomplete="off" />
+        <kbd>ESC</kbd>
+      </div>
+      <div class="cmd-list" id="cmdList"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

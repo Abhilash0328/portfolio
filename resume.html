@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N Abhilash — AI/ML &amp; Data Science Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #0f172a;
+      --body: #1e293b;
+      --muted: #475569;
+      --accent: #0f3d5e;
+      --rule: #cbd5e1;
+      --bg: #0b0c10;
+      --paper: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--body);
+      line-height: 1.38;
+      font-size: 9.2pt;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .toolbar {
+      max-width: 8.5in;
+      margin: 20px auto 12px;
+      padding: 12px 18px;
+      background: #14151c;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #f4f4f6;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    .toolbar span {
+      color: #a1a1aa;
+    }
+
+    .toolbar strong {
+      color: #f4f4f6;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.18s ease;
+    }
+
+    .btn-primary {
+      background: #f4f4f6;
+      color: #09090b;
+    }
+
+    .btn-primary:hover {
+      background: #fde68a;
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.06);
+      color: #e4e4e7;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .page {
+      width: 8.5in;
+      min-height: 11in;
+      margin: 0 auto 36px;
+      background: var(--paper);
+      padding: 0.44in 0.54in;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+      border-radius: 4px;
+    }
+
+    /* Executive LaTeX-Grade Header */
+    header {
+      border-bottom: 1.5px solid var(--ink);
+      padding-bottom: 9px;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+    }
+
+    h1 {
+      font-family: "Source Serif 4", Georgia, serif;
+      font-size: 22pt;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      line-height: 1.05;
+    }
+
+    .role-tag {
+      font-size: 9.4pt;
+      font-weight: 600;
+      color: var(--accent);
+      margin-top: 3px;
+    }
+
+    .contact-stack {
+      text-align: right;
+      font-size: 8.6pt;
+      color: var(--muted);
+      line-height: 1.48;
+    }
+
+    .contact-stack a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-stack a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-top: 10px;
+    }
+
+    h2 {
+      font-size: 8.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.1px;
+      color: var(--accent);
+      border-bottom: 0.9px solid var(--rule);
+      padding-bottom: 2.5px;
+      margin-bottom: 6px;
+    }
+
+    .summary {
+      font-size: 9pt;
+      color: var(--body);
+    }
+
+    .entry {
+      margin-bottom: 8px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      font-size: 9.4pt;
+      color: var(--ink);
+    }
+
+    .entry-stack {
+      font-weight: 500;
+      font-size: 8.5pt;
+      color: var(--muted);
+    }
+
+    .entry-meta {
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .entry-meta a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .entry-meta a:hover {
+      text-decoration: underline;
+    }
+
+    .entry-sub {
+      font-size: 8.6pt;
+      color: var(--muted);
+      margin-top: 1px;
+    }
+
+    ul {
+      margin: 3px 0 0 15px;
+      padding: 0;
+    }
+
+    li {
+      font-size: 8.85pt;
+      color: var(--body);
+      margin-bottom: 2.4px;
+    }
+
+    li strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .skills-table {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      row-gap: 3.5px;
+      column-gap: 10px;
+      font-size: 8.8pt;
+    }
+
+    .sk-label {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .sk-val {
+      color: var(--body);
+    }
+
+    @page {
+      size: letter;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .page {
+        margin: 0;
+        border-radius: 0;
+        box-shadow: none;
+        width: 100%;
+        min-height: auto;
+        padding: 0.4in 0.5in;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span><strong>Executive 1-Page ATS Resume</strong> — Save as PDF with Margins = None &amp; Headers/Footers unchecked.</span>
+    <div class="toolbar-actions">
+      <a href="index.html" class="btn btn-secondary">← Portfolio</a>
+      <button class="btn btn-primary" onclick="window.print()">Download / Save as PDF</button>
+    </div>
+  </div>
+
+  <main class="page">
+    <header>
+      <div>
+        <h1>N Abhilash</h1>
+        <div class="role-tag">AI/ML &amp; Data Science Engineer · GenAI, NLP &amp; Production ML</div>
+      </div>
+      <div class="contact-stack">
+        <div>Bangalore, India · +91 86607 27569</div>
+        <div>
+          <a href="mailto:nabhilash0328@gmail.com">nabhilash0328@gmail.com</a> ·
+          <a href="https://github.com/Abhilash0328" target="_blank" rel="noopener">github.com/Abhilash0328</a>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p class="summary">
+        MCA candidate at PES University specializing in Production GenAI, Machine Learning, NLP, and real-time analytics. Experienced in deploying containerized FastAPI + Gemini 4 LLM applications on Google Cloud Run, building leakage-free cross-validation benchmarks, designing hybrid retrieval systems, and engineering Kafka-to-Spark streaming platforms.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">Master of Computer Applications (MCA) — PES University, Bangalore</div>
+          <div class="entry-meta">2025 – 2027 (Expected)</div>
+        </div>
+        <div class="entry-sub">Focus: Machine Learning, Natural Language Processing, Big Data Analytics, Cloud &amp; Software Engineering</div>
+      </div>
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">Bachelor of Computer Applications (BCA) — KLE Society PC Jabin Science College, Hubli</div>
+          <div class="entry-meta">CGPA: 8.03 / 10</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected AI &amp; Machine Learning Projects</h2>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">Nivesh Rakshak — Privacy-First Investment-Scam Checker</div>
+          <div class="entry-meta"><a href="https://github.com/Abhilash0328/nivesh-rakshak" target="_blank" rel="noopener">GitHub</a> · <a href="https://nivesh-rakshak-3apdflhynq-as.a.run.app" target="_blank" rel="noopener">Live App</a> · Gemini 4 Sprint</div>
+        </div>
+        <div class="entry-sub"><em>Tech: Google Gemini 4 API, FastAPI, Pydantic v2, React 19, TypeScript, Google Cloud Run, Firestore, Docker, GitHub Actions</em></div>
+        <ul>
+          <li>Architected and deployed a multimodal WhatsApp/Telegram scam-verification PWA &amp; FastAPI engine on <strong>Google Cloud Run</strong> (2 containerized services, Cloud Build, Secret Manager, Firestore) protecting Indian retail investors.</li>
+          <li>Combined <strong>Gemini 4 structured Pydantic extraction &amp; Vision OCR</strong> with <strong>Google Search Grounding</strong> and <strong>12 deterministic SEBI/NSE/NPCI/typosquatting rules</strong> (enforcing cited official URLs) plus in-browser phone-number PII masking.</li>
+          <li>Achieved <strong>100% Precision, 100% Recall, and 100% F1</strong> across a 60-chat multilingual benchmark (English, Hindi, Kannada + screenshots/QR/APKs), with <strong>0.034s p95 live latency</strong> and <strong>64 automated tests passing</strong> in GitHub Actions CI.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">BugSense — Software Failure Analysis &amp; Root Cause Prediction</div>
+          <div class="entry-meta">MCA Capstone (In Progress)</div>
+        </div>
+        <div class="entry-sub"><em>Tech: Python, Scikit-learn, TF-IDF NLP, Logistic Regression, Naive Bayes, Joblib, Streamlit, SQLite</em></div>
+        <ul>
+          <li>Built an offline NLP &amp; retrieval system over <strong>367 labelled Java bug reports</strong> (Hirsch &amp; Hofer benchmark) with leakage-free TF-IDF (1–2 grams) + 33 domain keyword signals validated across 5-fold × 10 repeated CV and unseen-project holdout tests.</li>
+          <li>Trained a dual-model pipeline predicting <strong>12 failure categories</strong> (Logistic Regression: <strong>0.443 ± 0.051 Macro-F1</strong> vs. 0.027 baseline; Deadlock 0.76, Memory Leak 0.75) and <strong>3 root causes</strong> (Naive Bayes: <strong>0.803 ± 0.050 Macro-F1</strong> vs. 0.170 baseline).</li>
+          <li>Engineered a probability-weighted hybrid retriever (0.70 cosine + 0.15 P(cat) + 0.15 P(rc)), lifting <strong>Hit@5 from 0.534 to 0.675 (+14.1%)</strong> and <strong>MRR from 0.525 to 0.572</strong>; packaged in joblib with Streamlit + SQLite (PBKDF2-SHA256 auth, explainability &amp; fix playbooks).</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">InsiderShield — Real-Time Insider Threat Detection Platform</div>
+          <div class="entry-meta"><a href="https://github.com/Abhilash0328/InsiderShield" target="_blank" rel="noopener">GitHub</a> · Team Project</div>
+        </div>
+        <div class="entry-sub"><em>Tech: Apache Kafka, Apache Spark, Python, Scikit-learn, K-Means Clustering, Gemini API</em></div>
+        <ul>
+          <li>Co-developed a real-time threat monitoring platform using a simulated <strong>Kafka-to-Spark</strong> streaming pipeline processing user activity telemetry from ingestion through alerting.</li>
+          <li>Built a <strong>7-day-ahead breach risk forecasting model</strong> paired with <strong>K-Means behavioral clustering</strong> to flag anomalous users; integrated the <strong>Gemini API</strong> for plain-English threat summaries and one-click audit-ready PDF incident reports.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-top">
+          <div class="entry-title">Public Complaint Resolution Time Prediction System</div>
+          <div class="entry-meta">ML &amp; Geospatial</div>
+        </div>
+        <div class="entry-sub"><em>Tech: Python, Pandas, Scikit-learn, Random Forest, Plotly, Streamlit</em></div>
+        <ul>
+          <li>Developed an end-to-end ML regression pipeline (cleaning, EDA, feature engineering, Random Forest) predicting civic complaint resolution timelines and built interactive geospatial dashboards highlighting slow-performing regions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-table">
+        <div class="sk-label">Languages &amp; Data</div>
+        <div class="sk-val">Python, SQL, SQLite, TypeScript, JavaScript, C, Firestore, Pandas, NumPy, SciPy</div>
+
+        <div class="sk-label">GenAI &amp; LLM Systems</div>
+        <div class="sk-val">Google Gemini 4 API (Structured Pydantic Output, Vision OCR, Search Grounding), Guardrails, Eval Benchmarks, Prompt-Injection Defense</div>
+
+        <div class="sk-label">Machine Learning &amp; NLP</div>
+        <div class="sk-val">Scikit-learn, Classification &amp; Regression, Logistic Regression, Naive Bayes, Linear SVM, Random Forest, K-Means, TF-IDF, Hybrid IR, Repeated/Group CV, OpenCV</div>
+
+        <div class="sk-label">Backend &amp; Streaming</div>
+        <div class="sk-val">FastAPI, Pydantic v2, Apache Kafka, Apache Spark, Apache Flink, Streamlit, Plotly, React, Node.js, Tailwind CSS</div>
+
+        <div class="sk-label">Cloud &amp; Engineering</div>
+        <div class="sk-val">Google Cloud Run, Cloud Build, Artifact Registry, Secret Manager, Docker, GitHub Actions CI, pytest, ruff, Git/GitHub, AWS (Fundamentals)</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
