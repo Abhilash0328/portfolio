@@ -844,6 +844,7 @@ const COMMANDS = [
   { label: "Case Study: BugSense MCA Capstone", hint: "Drawer", run: () => openModal("bugsense") },
   { label: "Case Study: InsiderShield (Kafka + Spark)", hint: "Drawer", run: () => openModal("insidershield") },
   { label: "Open GitHub (@Abhilash0328)", hint: "GitHub ↗", run: () => window.open("https://github.com/Abhilash0328", "_blank") },
+  { label: "Open LinkedIn (N Abhilash)", hint: "LinkedIn ↗", run: () => window.open("https://www.linkedin.com/in/n-abhilash-4aaa42452", "_blank") },
   { label: "Copy Email (nabhilash0328@gmail.com)", hint: "Clipboard", run: () => copyEmail() },
   { label: "Toggle Dark / Light Theme", hint: "Theme", run: () => themeToggle.click() }
 ];
