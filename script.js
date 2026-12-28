@@ -399,6 +399,36 @@ const PROJECTS = [
     }
   },
   {
+    id: "paper-trail",
+    title: "Paper Trail — Supply Chain Control Tower",
+    badge: "🏆 Winner · EXCEPTIONS 2026 @ RVCE",
+    badgeStyle: "chip-emerald",
+    categories: ["ml", "genai", "streaming", "fullstack"],
+    visual: {
+      svg: `<svg width="132" height="34" viewBox="0 0 132 34" fill="none"><path d="M8 26 L42 10 L84 22 L122 8" stroke="#34d399" stroke-width="2" stroke-linecap="round"/><path d="M42 10 L84 6 L122 8" stroke="rgba(148,163,184,0.45)" stroke-width="1.4" stroke-dasharray="3 3"/><circle cx="8" cy="26" r="3.5" fill="#f59e0b"/><circle cx="42" cy="10" r="3.5" fill="#34d399"/><circle cx="84" cy="22" r="4" fill="#38bdf8"/><circle cx="122" cy="8" r="3.5" fill="#10b981"/></svg>`,
+      top: "0.9927 R² · 0.9787 AUC",
+      sub: "Dual-XGBoost + NetworkX"
+    },
+    summary:
+      "Winning 4-checkpoint real-time fleet & warehouse intelligence platform combining live GPS/SSE telemetry, SHA-256 hash-chained audit logs, Dual-XGBoost ETA & route-risk ML, NetworkX K-shortest-path rerouting, and a Gemini Agentic Copilot.",
+    metrics: ["66.6% Lower ETA MAE", "0.9787 Risk ROC-AUC", "SHA-256 Audit Chain"],
+    tags: ["FastAPI", "XGBoost", "NetworkX", "Gemini Copilot", "Next.js 15", "Leaflet", "PostgreSQL / Supabase"],
+    repoUrl: "https://github.com/Abhilash0328/RV_Exceptions",
+    details: {
+      problem:
+        "Traditional shipment trackers collapse when cellular dead zones drop GPS pings, storm corridors invalidate naive speed-based ETAs, or regional warehouse stockouts require multi-hop rerouting around failed hubs.",
+      approach: [
+        "Architected a dual-stream FastAPI + PostgreSQL/Supabase control plane separating high-frequency GPS vehicle telemetry (snap-to-route, dead-zone packet replay, coalesced SSE streaming, and QR mobile /driver device GPS) from a SHA-256 hash-chained tamper-evident audit log.",
+        "Trained a Dual-XGBoost ML engine over 6,000 multi-modal trips (18 features): XGBRegressor predicting physics-anchored ETA multipliers with counterfactual delay attribution, and XGBClassifier scoring SLA breach probability.",
+        "Built a NetworkX multi-objective optimizer (Yen's K-Shortest Simple Paths + UK DEFRA freight CO₂ factors) ranking AI_RECOMMENDED, FASTEST, GREENEST, and MOST_RELIABLE routes while auto-pruning failed hubs, paired with a Smart Warehouse stockout watchdog and Gemini tool-calling Ops Copilot."
+      ],
+      impact: [
+        "Won 1st Place at EXCEPTIONS 2026 (Branch Wars: Code Edition, Path 4) at RV College of Engineering.",
+        "Holdout ML Evaluation (1,200 test trips): XGBRegressor cut ETA MAE from 30.42 min (naive) to 10.15 min (66.6% reduction, R² = 0.9927); XGBClassifier reached ROC-AUC = 0.9787 and F1 = 0.9400."
+      ]
+    }
+  },
+  {
     id: "bugsense",
     title: "BugSense — Software Failure Analysis",
     badge: "MCA Capstone · In Progress",
@@ -840,6 +870,8 @@ const COMMANDS = [
     wbTabs.forEach((b) => b.classList.toggle("active", b.dataset.bench === "tuner"));
     renderBench("tuner");
   }},
+  { label: "Case Study: Paper Trail (EXCEPTIONS 2026 Winner 🏆)", hint: "Drawer", run: () => openModal("paper-trail") },
+  { label: "Open Paper Trail GitHub Repo (RV_Exceptions)", hint: "GitHub ↗", run: () => window.open("https://github.com/Abhilash0328/RV_Exceptions", "_blank") },
   { label: "Case Study: Nivesh Rakshak", hint: "Drawer", run: () => openModal("nivesh-rakshak") },
   { label: "Case Study: BugSense MCA Capstone", hint: "Drawer", run: () => openModal("bugsense") },
   { label: "Case Study: InsiderShield (Kafka + Spark)", hint: "Drawer", run: () => openModal("insidershield") },
